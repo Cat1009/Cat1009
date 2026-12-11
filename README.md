@@ -1,42 +1,29 @@
 # Hola, soy Catalina Mundell
-Soy estudiante de Ingeniería de Sistemas. Me gusta entender cómo funcionan las cosas por dentro, desde el software hasta el hardware.
+Soy estudiante de Ingeniería de Sistemas. Me gusta entender cómo funcionan las cosas por dentro, desde el software hasta el hardware. Me apaciona enfrentar proyectos dificiles que me obliguen a expandir mis conocimientos.
 
-Me gusta enfrentar proyectos dificiles que me obliguen a expandir mis conocimientos.
 
-<br>
-
-## 🔧 En qué estoy trabajando
+**🔧 En qué estoy trabajando:**
 - Proyectos con Arduino: Un tamagotchi, llaveros electrónicos y una cyberdeck
 - Aprendiendo y practicando con lo que veo en la facultad
 
-<br>
+**💻 Lenguajes**
 
-## 💻 Lenguajes
 - C++
 - Java
 - Haskell
 
-<br>
+**🛠️ Herramientas**
 
-## 🛠️ Herramientas
-- VS Code 
-- Arduino IDE 
-- NetBeans
-- Logisim
-- Docker
-- VirtualBox
+ - VS Code , Arduino IDE , NetBeans , Logisim , Docker , VirtualBox
 
-<br>
+**📫 Contacto**
 
-## 📫 Contacto
 [cata.mundell@gmail.com](mailto:cata.mundell@gmail.com)
- 
- <br>
  
 ---
 # 🙋Sobre mi
- - Prefiero el invierno
- - No me gusta el cafe
- - Ahora mismo me interesa aprender sobre homelabbing
- - Tengo una gata
+ - ❄️Prefiero el invierno
+ - ☕No me gusta el cafe
+ - 🌐Ahora mismo me interesa aprender sobre homelabbing
+ - 🐈‍⬛Tengo una gata
 
